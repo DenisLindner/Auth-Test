@@ -1,0 +1,21 @@
+@baseUrl = http://localhost:3333
+
+# Auth
+### Register
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{
+    "name": "Denis Lindo",
+    "email": "denis@email.com",
+    "password": "Denis123@"
+}
+
+### Login
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+    "email": "denis@email.com",
+    "password": "Denis123@"
+}
